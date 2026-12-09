@@ -1,0 +1,81 @@
+html {
+    height: 100%;
+}                   /* allows h100 classes in vertical centering to work */
+
+body {
+    background: url('/media/hero_image.webp') no-repeat center center fixed;
+    background-size: cover;
+    height: calc(100vh - 164px);
+    color: #555;
+    font-family: 'Lato';
+}                   /* ensures that the background image stays put in the centre of the page */
+                    /* 100vh minus 164 pixels is the eventual height of our top header */
+/* from Bulma */  /* CSS framework similar to bootstrap which ensures that font awesome icons stay perfectly centred and have a consistent size unless we manually change it */
+.icon {
+    align-items: center;
+    display: inline-flex;
+    justify-content: center;
+    height: 1.5rem;
+    width: 1.5rem;
+}
+
+.logo-font {
+    text-transform: uppercase;
+}
+/* makes it so that the logo only takes up as much space as the text requires and no more */
+.main-logo-link {
+    width: fit-content;
+}
+/* styling for buttons so that they match the theme of the Shop Now button on the homepage */
+.shop-now-button {
+    background: black;
+    color: white;
+    min-width: 260px;
+}
+
+.btn-black {
+    background: black;
+    color: white;
+}
+
+.shop-now-button:hover,
+.shop-now-button:active,
+.shop-now-button:focus,
+.btn-black:hover,
+.btn-black:active,
+.btn-black:focus {
+    background: #222;
+    color: white;
+}
+/* allows both primary and secondary call-to-action styling on all site buttons for consistent user experience */
+.text-black {
+    color: #000 !important;
+}
+
+.border-black {
+    border: 1px solid black !important;
+}
+
+/* -------------------------------- Media Queries */
+
+/* Slightly larger container on xl screens */  /* widens the default bootstrap container class on extra large screens */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 80%;
+  }
+}
+
+/* fixed top navbar only on medium and up */  /* minimum 992 pixels screen width to distinguish from mobile views */
+@media (min-width: 992px) {
+    .fixed-top-desktop-only {
+        position: fixed;
+        top: 0;
+        right: 0;
+        left: 0;
+        z-index: 1030;
+    }
+/* 164 pixels of padding added to our header container class to push the body down to the bottom of the main page header */
+    .header-container {
+        padding-top: 164px;
+    }
+}                    
