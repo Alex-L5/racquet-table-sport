@@ -55,6 +55,10 @@ body {
 .border-black {
     border: 1px solid black !important;
 }
+/* to make the background of the delivery banner black */
+.bg-black {
+    background: #000 !important;
+}
 
 /* -------------------------------- Media Queries */
 
